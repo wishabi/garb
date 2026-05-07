@@ -13,7 +13,7 @@ GEM
     jferris-mocha (0.9.8.20100526112143)
       rake
     minitest (3.3.0)
-    rake (0.9.2.2)
+    rake (12.3.3)
     shoulda (3.1.1)
       shoulda-context (~> 1.0)
       shoulda-matchers (~> 1.2)

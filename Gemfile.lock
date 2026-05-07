@@ -9,7 +9,7 @@ GEM
   specs:
     activesupport (3.2.8)
       i18n (~> 0.6)
-    i18n (0.6.1)
+    i18n (0.8.0)
     jferris-mocha (0.9.8.20100526112143)
       rake
     minitest (3.3.0)
